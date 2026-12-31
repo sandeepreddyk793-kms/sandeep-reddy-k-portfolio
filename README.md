@@ -2,7 +2,7 @@
 
 A single-page developer portfolio showcasing my Java full stack and IoT projects, technical skills, development process, and contact form.
 
-**Live site:** https://YOUR-SITE-URL/
+**Live site:** https://sandeep-reddy-k-portfolio.vercel.app/
 
 ## Tech Stack
 - React 19
