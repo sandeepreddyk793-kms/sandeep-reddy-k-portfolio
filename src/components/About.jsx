@@ -80,7 +80,7 @@ export default function About() {
                   <div className="flex-1 min-h-0 w-full rounded-xl overflow-hidden">
                     <img
                       src={stackImage}
-                      alt={personalInfo.name}
+                      alt="Sandeep Reddy k — Java full stack developer, TAP Academy student"
                       className="w-full h-full object-cover object-top"
                     />
                   </div>
